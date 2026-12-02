@@ -53,7 +53,11 @@ export function TopBar({
               : 'text-white focus-visible:ring-[#0071e3]'
           }`}
         >
+<<<<<<< HEAD
           THERMALLABS
+=======
+          UHI Atlas · India
+>>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
         </a>
 
         {/* Zone 2: App Search Bar + Single-line Navigation */}
