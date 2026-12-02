@@ -159,10 +159,7 @@ export default function App() {
   const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
 
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
-<<<<<<< HEAD
   const analyticsContainerRef = useRef<HTMLDivElement | null>(null);
-=======
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
 
   useEffect(() => {
     const handleResize = () => {
@@ -263,7 +260,6 @@ export default function App() {
     mapContainerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
-<<<<<<< HEAD
   const handleSelectAnalyticsTab = useCallback((tab: AnalyticsTab) => {
     setActiveAnalyticsTab(tab);
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
@@ -276,8 +272,6 @@ export default function App() {
     }
   }, []);
 
-=======
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
   const handleSelectSector = useCallback((sector: ResolvedIndiaSector) => {
     setSelectedSectorId(sector.id);
     if (typeof window !== 'undefined' && window.innerWidth < 1024) {
@@ -389,23 +383,18 @@ export default function App() {
         sectors={allSectors}
         activeLayer={activeLayer}
         onToggleTheme={() => setIsDark((prev) => !prev)}
-<<<<<<< HEAD
         onSelectTab={handleSelectAnalyticsTab}
-=======
         onSelectTab={setActiveAnalyticsTab}
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
         onFocusMap={handleFocusMap}
         onOpenMethodology={() => setIsMethodologyOpen(true)}
         onSelectSector={handleSelectSector}
         onSelectGeocodePlace={handleSelectGeocodePlace}
       />
 
-<<<<<<< HEAD
       <div className="flex-1 flex flex-col lg:flex-row min-h-0 relative lg:overflow-hidden">
         <main
           ref={mapContainerRef}
           className="flex-1 flex flex-col min-w-0 min-h-0 lg:h-full lg:overflow-hidden"
-=======
       <div className="flex-1 flex min-h-0 relative lg:overflow-hidden">
         {isSidebarOpen && (
           <div className="fixed inset-x-0 top-12 bottom-0 z-40 lg:static lg:inset-auto lg:z-20 flex bg-black/35 backdrop-blur-[2px] lg:bg-transparent lg:backdrop-blur-none">
@@ -448,7 +437,6 @@ export default function App() {
         <main
           ref={mapContainerRef}
           className="flex-1 flex flex-col min-w-0 min-h-0 lg:overflow-hidden"
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
         >
           <div className="relative flex-1 flex flex-col min-h-0">
             <IndiaLeafletMap
@@ -482,7 +470,6 @@ export default function App() {
               isDark={isDark}
             />
           </div>
-<<<<<<< HEAD
         </main>
 
         <aside
@@ -546,7 +533,6 @@ export default function App() {
             />
           </div>
         </aside>
-=======
 
           <AnalyticsPanel
             sectors={filteredSectors.length > 0 ? filteredSectors : allSectors}
@@ -561,7 +547,6 @@ export default function App() {
             onSelectSector={handleSelectSector}
           />
         </main>
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
       </div>
 
       <MethodologyDrawer

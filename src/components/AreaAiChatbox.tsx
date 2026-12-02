@@ -475,11 +475,8 @@ export function AreaAiChatbox({
     >
       {isOpen && (
         <section
-<<<<<<< HEAD
           aria-label="THERMA Area & Voice Climate Analyst"
-=======
           aria-label="Atlas AI Area & Voice Climate Analyst"
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
           className={`w-[min(380px,calc(100vw-2rem))] h-[min(460px,calc(100vh-5.5rem))] rounded-[11px] border flex flex-col overflow-hidden backdrop-blur-xl transition-colors ${
             isDark
               ? 'bg-[#0a0a0a]/96 border-[#facc15]/35 text-[#fef9c3] shadow-[0_16px_40px_rgba(0,0,0,0.85)]'
@@ -503,11 +500,8 @@ export function AreaAiChatbox({
                   aria-hidden="true"
                 />
                 <h2 className="text-xs font-semibold tracking-tight truncate">
-<<<<<<< HEAD
                   THERMA · Voice &amp; Area Analyst
-=======
                   Atlas AI · Voice &amp; Area Analyst
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
                 </h2>
               </div>
               <p
@@ -598,11 +592,8 @@ export function AreaAiChatbox({
                     ? `Listening: "${interimTranscript}"`
                     : 'Listening... speak your question about any India area'
                   : speakingMessageId
-<<<<<<< HEAD
                     ? 'Speaking THERMA response...'
-=======
                     ? 'Speaking Atlas AI response...'
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
                     : voiceNotice}
               </span>
               {speakingMessageId && (
@@ -805,11 +796,8 @@ export function AreaAiChatbox({
             <button
               type="submit"
               disabled={!input.trim() || isSending}
-<<<<<<< HEAD
               aria-label="Send question to THERMA"
-=======
               aria-label="Send question to Atlas AI"
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
               className={`p-2 rounded-[8px] transition-colors cursor-pointer shrink-0 disabled:opacity-40 ${
                 isDark
                   ? 'bg-[#facc15] text-black hover:bg-[#eab308]'
@@ -827,11 +815,8 @@ export function AreaAiChatbox({
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
-<<<<<<< HEAD
         aria-label={isOpen ? 'Minimize THERMA chatbox' : 'Open THERMA chatbox'}
-=======
         aria-label={isOpen ? 'Minimize Atlas AI chatbox' : 'Open Atlas AI chatbox'}
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
         className={`inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-[11px] text-xs font-semibold border transition-all cursor-pointer shadow-[0_6px_20px_rgba(0,0,0,0.18)] ${
           isDark
             ? 'bg-[#facc15] border-[#facc15] text-black hover:bg-[#eab308]'
@@ -839,13 +824,10 @@ export function AreaAiChatbox({
         }`}
       >
         <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" />
-<<<<<<< HEAD
         <span className="sm:hidden">{isOpen ? 'Hide' : 'THERMA'}</span>
         <span className="hidden sm:inline">{isOpen ? 'Hide THERMA' : 'Ask THERMA'}</span>
-=======
         <span className="sm:hidden">{isOpen ? 'Hide' : 'Atlas AI'}</span>
         <span className="hidden sm:inline">{isOpen ? 'Hide Atlas AI' : 'Ask Atlas AI'}</span>
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
       </button>
     </div>
   );

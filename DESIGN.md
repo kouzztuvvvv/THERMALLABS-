@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 name: Apple
 url: https://apple.com
@@ -640,7 +639,6 @@ _Note: breakpoints below are measured from the source. Adjust to the brand's act
   ]
 }
 -->
-=======
 ---
 name: Apple
 url: https://apple.com
@@ -1282,4 +1280,3 @@ _Note: breakpoints below are measured from the source. Adjust to the brand's act
   ]
 }
 -->
->>>>>>> 0267280 (Connect React frontend, FastAPI backend, and Supabase ingestion)
